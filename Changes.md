@@ -1,4 +1,4 @@
-Next Version will be 10.2.0. For planed changes see corresponding Milestone in Issues.
+Next Version will be 10.2.0. For planed changes see corresponding milestone in Issues.
 
 ### 10.2.0  
 **Vert.x 3.3.2**  
